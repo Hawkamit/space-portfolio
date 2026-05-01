@@ -46,6 +46,10 @@ Here is the folder structure of this app.
 <!--- FOLDER_STRUCTURE_START --->
 ```bash
 space-portfolio/
+  |- .venv/
+    |-- bin/
+    |-- lib/
+    |-- pyvenv.cfg
   |- app/
     |-- apple-icon.png
     |-- favicon.ico
